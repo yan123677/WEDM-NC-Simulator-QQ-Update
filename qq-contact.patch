@@ -1,0 +1,154 @@
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -2,7 +2,7 @@
+ 
+ > **开源协议**：GNU General Public License v3.0 ([LICENSE](LICENSE))  
+ > **发布形态**：Windows 10/11 桌面版（`desktop/`，Electron 42） · Windows 7 SP1 x64 独立版（`desktop-win7/`，Electron 22）  
+-> **作者联系**：QQ `1958967069`  
++> **作者联系**：QQ `2221616674`
+ > **完全离线**：无任何网络请求，解析、偏置计算、几何体检、CAD 导出与 3D 渲染全部在本地完成。
+ 
+ 面向**慢走丝线切割（WEDM）XYUV 四轴加工程序**的离线轨迹仿真与代码体检工具。
+diff --git a/desktop-win7/RELEASE-NOTICE.txt b/desktop-win7/RELEASE-NOTICE.txt
+--- a/desktop-win7/RELEASE-NOTICE.txt
++++ b/desktop-win7/RELEASE-NOTICE.txt
+@@ -1,5 +1,5 @@
+ WEDM NC 模拟器 · Windows 7 SP1 x64 独立开源发布版
+-作者联系 QQ：1958967069
++作者联系 QQ：2221616674
+ 开源协议：GNU General Public License v3.0 (GPL-3.0-or-later)
+ 
+ 本软件依据 GNU GPL-3.0 协议开源发布，您可以自由使用、学习、修改与再分发。
+diff --git a/desktop-win7/main.cjs b/desktop-win7/main.cjs
+--- a/desktop-win7/main.cjs
++++ b/desktop-win7/main.cjs
+@@ -37,7 +37,7 @@
+ if (hiDpiSmoke) app.commandLine.appendSwitch('force-device-scale-factor', '1.5');
+ const limit = 12 * 1024 * 1024;
+ const programLibrary = 'D:\\NC\\NC';
+-const authorQQ = '1958967069';
++const authorQQ = '2221616674';
+ const authorQqWeb = `https://ti.qq.com/qcard/index.html?qq=${authorQQ}`;
+ const filters = [
+@@ -1253,6 +1253,6 @@
+ /*! 
+  * SPDX-License-Identifier: GPL-3.0-or-later
+- * Copyright (C) 2026 WEDM NC Simulator author (QQ: 1958967069)
++ * Copyright (C) 2026 WEDM NC Simulator author (QQ: 2221616674)
+  * Licensed under the GNU General Public License v3.0 or later. See LICENSE.
+  */
+diff --git a/desktop-win7/package.json b/desktop-win7/package.json
+--- a/desktop-win7/package.json
++++ b/desktop-win7/package.json
+@@ -33,7 +33,7 @@
+   "build": {
+     "appId": "com.wedm.sim.desktop.win7",
+     "productName": "WEDM NC Simulator Win7",
+-    "copyright": "Copyright © WEDM NC Simulator author · QQ 1958967069",
++    "copyright": "Copyright © WEDM NC Simulator author · QQ 2221616674",
+     "directories": {
+       "output": "release"
+     },
+diff --git a/desktop-win7/preload.cjs b/desktop-win7/preload.cjs
+--- a/desktop-win7/preload.cjs
++++ b/desktop-win7/preload.cjs
+@@ -75,6 +75,6 @@
+ /*! 
+  * SPDX-License-Identifier: GPL-3.0-or-later
+- * Copyright (C) 2026 WEDM NC Simulator author (QQ: 1958967069)
++ * Copyright (C) 2026 WEDM NC Simulator author (QQ: 2221616674)
+  * Licensed under the GNU General Public License v3.0 or later. See LICENSE.
+  */
+diff --git "a/desktop-win7/\344\275\277\347\224\250\350\257\264\346\230\216-Win7.md" "b/desktop-win7/\344\275\277\347\224\250\350\257\264\346\230\216-Win7.md"
+--- "a/desktop-win7/\344\275\277\347\224\250\350\257\264\346\230\216-Win7.md"
++++ "b/desktop-win7/\344\275\277\347\224\250\350\257\264\346\230\216-Win7.md"
+@@ -14,4 +14,4 @@
+ ## 数据隔离
+ - 本版本的配置文件与缓存独立存储在 `%APPDATA%\\wedm-nc-desktop-win7\\`，不会覆盖或影响 Win10/11 主线版本的数据。
+ 
+-作者联系 QQ：`1958967069`
++作者联系 QQ：`2221616674`
+diff --git a/desktop/RELEASE-NOTICE.txt b/desktop/RELEASE-NOTICE.txt
+--- a/desktop/RELEASE-NOTICE.txt
++++ b/desktop/RELEASE-NOTICE.txt
+@@ -1,5 +1,5 @@
+ WEDM NC 模拟器 · Windows 桌面开源发布版
+-作者联系 QQ：1958967069
++作者联系 QQ：2221616674
+ 开源协议：GNU General Public License v3.0 (GPL-3.0-or-later)
+ 
+ 本软件依据 GNU GPL-3.0 协议开源发布，您可以自由使用、学习、修改与再分发。
+diff --git a/desktop/main.cjs b/desktop/main.cjs
+--- a/desktop/main.cjs
++++ b/desktop/main.cjs
+@@ -29,7 +29,7 @@
+ if (hiDpiSmoke) app.commandLine.appendSwitch('force-device-scale-factor', '1.5');
+ const limit = 12 * 1024 * 1024;
+ const programLibrary = 'D:\\NC\\NC';
+-const authorQQ = '1958967069';
++const authorQQ = '2221616674';
+ const authorQqWeb = `https://ti.qq.com/qcard/index.html?qq=${authorQQ}`;
+ const filters = [
+@@ -1242,6 +1242,6 @@
+ /*! 
+  * SPDX-License-Identifier: GPL-3.0-or-later
+- * Copyright (C) 2026 WEDM NC Simulator author (QQ: 1958967069)
++ * Copyright (C) 2026 WEDM NC Simulator author (QQ: 2221616674)
+  * Licensed under the GNU General Public License v3.0 or later. See LICENSE.
+  */
+diff --git a/desktop/package.json b/desktop/package.json
+--- a/desktop/package.json
++++ b/desktop/package.json
+@@ -38,7 +38,7 @@
+   "build": {
+     "appId": "com.wedm.sim.desktop",
+     "productName": "WEDM NC Simulator",
+-    "copyright": "Copyright © WEDM NC Simulator author · QQ 1958967069",
++    "copyright": "Copyright © WEDM NC Simulator author · QQ 2221616674",
+     "directories": {
+       "output": "release"
+     },
+diff --git a/desktop/preload.cjs b/desktop/preload.cjs
+--- a/desktop/preload.cjs
++++ b/desktop/preload.cjs
+@@ -68,6 +68,6 @@
+ /*! 
+  * SPDX-License-Identifier: GPL-3.0-or-later
+- * Copyright (C) 2026 WEDM NC Simulator author (QQ: 1958967069)
++ * Copyright (C) 2026 WEDM NC Simulator author (QQ: 2221616674)
+  * Licensed under the GNU General Public License v3.0 or later. See LICENSE.
+  */
+diff --git a/desktop/src/app.ts b/desktop/src/app.ts
+--- a/desktop/src/app.ts
++++ b/desktop/src/app.ts
+@@ -2334,6 +2334,6 @@
+ void boot().then(() => window.desktopTest?.report(), (error) => {
+ /*! 
+  * SPDX-License-Identifier: GPL-3.0-or-later
+- * Copyright (C) 2026 WEDM NC Simulator author (QQ: 1958967069)
++ * Copyright (C) 2026 WEDM NC Simulator author (QQ: 2221616674)
+  * Licensed under the GNU General Public License v3.0 or later. See LICENSE.
+  */
+diff --git a/desktop/src/smoke.ts b/desktop/src/smoke.ts
+--- a/desktop/src/smoke.ts
++++ b/desktop/src/smoke.ts
+@@ -1235,7 +1235,7 @@
+   'FANUC D1S1/G60 auto-detects, supports G54.1 P1 / G29 / G48, and parses integer G04 P2000 as 2.00 s');
+ 
+   el('about').click();
+-  await until(() => el<HTMLDialogElement>('aboutDialog').open && el('authorQq').textContent === '1958967069', 'About shows the packaged author identity');
++  await until(() => el<HTMLDialogElement>('aboutDialog').open && el('authorQq').textContent === '2221616674', 'About shows the packaged author identity');
+   const aboutArt = document.querySelector<HTMLImageElement>('#aboutDialog .about-art');
+   check(!!aboutArt && aboutArt.getAttribute('src') === 'about-art.webp', 'About dialog renders the author portrait artwork');
+   el('copyQq').click();
+diff --git a/desktop/workspace.cjs b/desktop/workspace.cjs
+--- a/desktop/workspace.cjs
++++ b/desktop/workspace.cjs
+@@ -238,6 +238,6 @@
+ /*! 
+  * SPDX-License-Identifier: GPL-3.0-or-later
+- * Copyright (C) 2026 WEDM NC Simulator author (QQ: 1958967069)
++ * Copyright (C) 2026 WEDM NC Simulator author (QQ: 2221616674)
+  * Licensed under the GNU General Public License v3.0 or later. See LICENSE.
+  */
